@@ -1,5 +1,7 @@
 # llamaparse-pdf-to-md
 
+> **English summary:** Modern Python 3.11+ (`uv`) CLI built on the official **LlamaParse v2 (`llama-cloud`) SDK** to batch-convert PDF collections into clean, RAG/LLM-ready Markdown. Supports parallel execution (`--concurrency`), transient-error retries, cache-aware resume, automatic image extraction & descriptions, natural-sort consolidated output, `--dry-run`, and offline `--postprocess-only` cleanup.
+
 CLI en Python para convertir carpetas de PDFs a **Markdown limpio** optimizado para **LLM / RAG / NotebookLM** y lectura directa, usando el SDK oficial de **LlamaParse v2** (`llama-cloud`).
 
 ## Características
